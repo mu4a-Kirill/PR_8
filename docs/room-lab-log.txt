@@ -1,0 +1,109 @@
+2026-12-11 14:13:12.566  2167-2231  ROOM_LAB                com.example.pr_8                     D  === Начало проверки Room, вариант 11 ===
+2026-12-11 14:13:12.566  2167-2231  ROOM_LAB                com.example.pr_8                     D  > addcuisine "Итальянская"
+2026-12-11 14:13:12.653  2167-2233  ROOM_LAB                com.example.pr_8                     D  Добавлена кухня с id=1
+2026-12-11 14:13:12.653  2167-2233  ROOM_LAB                com.example.pr_8                     D  > addcuisine "Русская"
+2026-12-11 14:13:12.682  2167-2233  ROOM_LAB                com.example.pr_8                     D  Добавлена кухня с id=2
+2026-12-11 14:13:12.682  2167-2233  ROOM_LAB                com.example.pr_8                     D  > addcuisine "Азиатская"
+2026-12-11 14:13:12.690  2167-2233  ROOM_LAB                com.example.pr_8                     D  Добавлена кухня с id=3
+2026-12-11 14:13:12.691  2167-2233  ROOM_LAB                com.example.pr_8                     D  > addcuisine ""
+2026-12-11 14:13:12.692  2167-2233  ROOM_LAB                com.example.pr_8                     E  Ошибка: Название кухни не должно быть пустым
+2026-12-11 14:13:12.692  2167-2233  ROOM_LAB                com.example.pr_8                     D  > listcuisines
+2026-12-11 14:13:12.693  2167-2233  ROOM_LAB                com.example.pr_8                     D  Cuisine(id=3, title=Азиатская)
+2026-12-11 14:13:12.693  2167-2233  ROOM_LAB                com.example.pr_8                     D  Cuisine(id=1, title=Итальянская)
+2026-12-11 14:13:12.693  2167-2233  ROOM_LAB                com.example.pr_8                     D  Cuisine(id=2, title=Русская)
+2026-12-11 14:13:12.693  2167-2233  ROOM_LAB                com.example.pr_8                     D  > add 1 "Паста Карбонара" 25 550 DINNER
+2026-12-11 14:13:12.699  2167-2233  ROOM_LAB                com.example.pr_8                     D  Добавлен рецепт с id=1
+2026-12-11 14:13:12.699  2167-2233  ROOM_LAB                com.example.pr_8                     D  > add 1 "Пицца Маргарита" 30 700 DINNER
+2026-12-11 14:13:12.706  2167-2231  ROOM_LAB                com.example.pr_8                     D  Добавлен рецепт с id=2
+2026-12-11 14:13:12.707  2167-2231  ROOM_LAB                com.example.pr_8                     D  > add 2 "Борщ" 60 320 LUNCH
+2026-12-11 14:13:12.710  2167-2231  ROOM_LAB                com.example.pr_8                     D  Добавлен рецепт с id=3
+2026-12-11 14:13:12.710  2167-2231  ROOM_LAB                com.example.pr_8                     D  > add 2 "Сырники" 20 410 BREAKFAST
+2026-12-11 14:13:12.713  2167-2231  ROOM_LAB                com.example.pr_8                     D  Добавлен рецепт с id=4
+2026-12-11 14:13:12.713  2167-2231  ROOM_LAB                com.example.pr_8                     D  > add 3 "Вок с курицей" 35 480 DINNER
+2026-12-11 14:13:12.717  2167-2231  ROOM_LAB                com.example.pr_8                     D  Добавлен рецепт с id=5
+2026-12-11 14:13:12.717  2167-2231  ROOM_LAB                com.example.pr_8                     D  > add 1 "" 20 300 DINNER
+2026-12-11 14:13:12.720  2167-2231  ROOM_LAB                com.example.pr_8                     E  Ошибка: Название рецепта не должно быть пустым
+2026-12-11 14:13:12.720  2167-2231  ROOM_LAB                com.example.pr_8                     D  > addmany 1 "Ризотто|20|450|DINNER;Лазанья|45|620|DINNER"
+2026-12-11 14:13:12.742  2167-2231  ROOM_LAB                com.example.pr_8                     D  В транзакции добавлено записей: 2
+2026-12-11 14:13:12.742  2167-2231  ROOM_LAB                com.example.pr_8                     D  > list
+2026-12-11 14:13:12.762  2167-2231  ROOM_LAB                com.example.pr_8                     D  id=3, кухня=2, Борщ, 60 мин, 320 ккал, LUNCH
+2026-12-11 14:13:12.762  2167-2231  ROOM_LAB                com.example.pr_8                     D  id=5, кухня=3, Вок с курицей, 35 мин, 480 ккал, DINNER
+2026-12-11 14:13:12.762  2167-2231  ROOM_LAB                com.example.pr_8                     D  id=7, кухня=1, Лазанья, 45 мин, 620 ккал, DINNER
+2026-12-11 14:13:12.762  2167-2231  ROOM_LAB                com.example.pr_8                     D  id=1, кухня=1, Паста Карбонара, 25 мин, 550 ккал, DINNER
+2026-12-11 14:13:12.762  2167-2231  ROOM_LAB                com.example.pr_8                     D  id=2, кухня=1, Пицца Маргарита, 30 мин, 700 ккал, DINNER
+2026-12-11 14:13:12.762  2167-2231  ROOM_LAB                com.example.pr_8                     D  id=6, кухня=1, Ризотто, 20 мин, 450 ккал, DINNER
+2026-12-11 14:13:12.762  2167-2231  ROOM_LAB                com.example.pr_8                     D  id=4, кухня=2, Сырники, 20 мин, 410 ккал, BREAKFAST
+2026-12-11 14:13:12.762  2167-2231  ROOM_LAB                com.example.pr_8                     D  > list 2
+2026-12-11 14:13:12.763  2167-2231  ROOM_LAB                com.example.pr_8                     D  id=3, кухня=2, Борщ, 60 мин, 320 ккал, LUNCH
+2026-12-11 14:13:12.764  2167-2231  ROOM_LAB                com.example.pr_8                     D  id=4, кухня=2, Сырники, 20 мин, 410 ккал, BREAKFAST
+2026-12-11 14:13:12.764  2167-2231  ROOM_LAB                com.example.pr_8                     D  > find "Паста"
+2026-12-11 14:13:12.771  2167-2231  ROOM_LAB                com.example.pr_8                     D  find 'Паста': getAll().filter — 1 записей, 5 мс
+2026-12-11 14:13:12.771  2167-2231  ROOM_LAB                com.example.pr_8                     D  find 'Паста': @Query — 1 записей, 1 мс
+2026-12-11 14:13:12.771  2167-2231  ROOM_LAB                com.example.pr_8                     D  Вывод по замеру: @Query быстрее в данном запуске
+2026-12-11 14:13:12.771  2167-2231  ROOM_LAB                com.example.pr_8                     D  Recipe(id=1, cuisineId=1, title=Паста Карбонара, minutes=25, calories=550, type=DINNER)
+2026-12-11 14:13:12.771  2167-2231  ROOM_LAB                com.example.pr_8                     D  > fast 30
+2026-12-11 14:13:12.774  2167-2231  ROOM_LAB                com.example.pr_8                     D  Рецепты быстрее 30 мин: 3
+2026-12-11 14:13:12.774  2167-2231  ROOM_LAB                com.example.pr_8                     D  Recipe(id=6, cuisineId=1, title=Ризотто, minutes=20, calories=450, type=DINNER)
+2026-12-11 14:13:12.774  2167-2231  ROOM_LAB                com.example.pr_8                     D  Recipe(id=4, cuisineId=2, title=Сырники, minutes=20, calories=410, type=BREAKFAST)
+2026-12-11 14:13:12.774  2167-2231  ROOM_LAB                com.example.pr_8                     D  Recipe(id=1, cuisineId=1, title=Паста Карбонара, minutes=25, calories=550, type=DINNER)
+2026-12-11 14:13:12.774  2167-2231  ROOM_LAB                com.example.pr_8                     D  > stat
+2026-12-11 14:13:12.775  2167-2231  ROOM_LAB                com.example.pr_8                     D  Всего рецептов: 7
+2026-12-11 14:13:12.783  2167-2231  ROOM_LAB                com.example.pr_8                     D  Средняя калорийность: 504.29 ккал
+2026-12-11 14:13:12.783  2167-2231  ROOM_LAB                com.example.pr_8                     D  > join
+2026-12-11 14:13:12.799  2167-2231  ROOM_LAB                com.example.pr_8                     D  Борщ — Русская, 60 мин, 320 ккал, LUNCH
+2026-12-11 14:13:12.799  2167-2231  ROOM_LAB                com.example.pr_8                     D  Вок с курицей — Азиатская, 35 мин, 480 ккал, DINNER
+2026-12-11 14:13:12.799  2167-2231  ROOM_LAB                com.example.pr_8                     D  Лазанья — Итальянская, 45 мин, 620 ккал, DINNER
+2026-12-11 14:13:12.799  2167-2231  ROOM_LAB                com.example.pr_8                     D  Паста Карбонара — Итальянская, 25 мин, 550 ккал, DINNER
+2026-12-11 14:13:12.799  2167-2231  ROOM_LAB                com.example.pr_8                     D  Пицца Маргарита — Итальянская, 30 мин, 700 ккал, DINNER
+2026-12-11 14:13:12.799  2167-2231  ROOM_LAB                com.example.pr_8                     D  Ризотто — Итальянская, 20 мин, 450 ккал, DINNER
+2026-12-11 14:13:12.799  2167-2231  ROOM_LAB                com.example.pr_8                     D  Сырники — Русская, 20 мин, 410 ккал, BREAKFAST
+2026-12-11 14:13:12.800  2167-2231  ROOM_LAB                com.example.pr_8                     D  > flow 1
+2026-12-11 14:13:12.868  2167-2232  ROOM_LAB                com.example.pr_8                     D  Flow выдал 4 рецептов для кухни id=1
+2026-12-11 14:13:12.868  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=7, cuisineId=1, title=Лазанья, minutes=45, calories=620, type=DINNER)
+2026-12-11 14:13:12.868  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=1, cuisineId=1, title=Паста Карбонара, minutes=25, calories=550, type=DINNER)
+2026-12-11 14:13:12.868  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=2, cuisineId=1, title=Пицца Маргарита, minutes=30, calories=700, type=DINNER)
+2026-12-11 14:13:12.868  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=6, cuisineId=1, title=Ризотто, minutes=20, calories=450, type=DINNER)
+2026-12-11 14:13:12.868  2167-2232  ROOM_LAB                com.example.pr_8                     D  > update 1 1 "Паста Карбонара обновлённая" 22 530 DINNER
+2026-12-11 14:13:12.886  2167-2232  ROOM_LAB                com.example.pr_8                     D  Обновлён рецепт с id=1
+2026-12-11 14:13:12.886  2167-2232  ROOM_LAB                com.example.pr_8                     D  > update 999999 1 "Несуществующий рецепт" 20 300 DINNER
+2026-12-11 14:13:12.892  2167-2232  ROOM_LAB                com.example.pr_8                     E  Ошибка: Рецепт с id=999999 не найден
+2026-12-11 14:13:12.892  2167-2232  ROOM_LAB                com.example.pr_8                     D  > delete 4
+2026-12-11 14:13:12.896  2167-2232  ROOM_LAB                com.example.pr_8                     D  Удалён рецепт с id=4
+2026-12-11 14:13:12.897  2167-2232  ROOM_LAB                com.example.pr_8                     D  > delete 999999
+2026-12-11 14:13:12.898  2167-2232  ROOM_LAB                com.example.pr_8                     E  Ошибка: Рецепт с id=999999 не найден
+2026-12-11 14:13:12.898  2167-2232  ROOM_LAB                com.example.pr_8                     D  > list 1
+2026-12-11 14:13:12.902  2167-2232  ROOM_LAB                com.example.pr_8                     D  id=7, кухня=1, Лазанья, 45 мин, 620 ккал, DINNER
+2026-12-11 14:13:12.902  2167-2232  ROOM_LAB                com.example.pr_8                     D  id=1, кухня=1, Паста Карбонара обновлённая, 22 мин, 530 ккал, DINNER
+2026-12-11 14:13:12.902  2167-2232  ROOM_LAB                com.example.pr_8                     D  id=2, кухня=1, Пицца Маргарита, 30 мин, 700 ккал, DINNER
+2026-12-11 14:13:12.902  2167-2232  ROOM_LAB                com.example.pr_8                     D  id=6, кухня=1, Ризотто, 20 мин, 450 ккал, DINNER
+2026-12-11 14:13:12.903  2167-2232  ROOM_LAB                com.example.pr_8                     D  > benchmark
+2026-12-11 14:13:13.491  2167-2232  ROOM_LAB                com.example.pr_8                     D  Для замера добавлено 1000 записей за 579 мс
+2026-12-11 14:13:13.491  2167-2232  ROOM_LAB                com.example.pr_8                     D  > find "Паста"
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  find 'Паста': getAll().filter — 101 записей, 46 мс
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  find 'Паста': @Query — 101 записей, 4 мс
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Вывод по замеру: @Query быстрее в данном запуске
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=1, cuisineId=1, title=Паста Карбонара обновлённая, minutes=22, calories=530, type=DINNER)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=17, cuisineId=3, title=Паста тестовая 10, minutes=20, calories=160, type=LUNCH)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=107, cuisineId=3, title=Паста тестовая 100, minutes=30, calories=250, type=DESSERT)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=1007, cuisineId=3, title=Паста тестовая 1000, minutes=50, calories=550, type=DESSERT)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=117, cuisineId=3, title=Паста тестовая 110, minutes=40, calories=260, type=LUNCH)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=127, cuisineId=3, title=Паста тестовая 120, minutes=50, calories=270, type=DESSERT)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=137, cuisineId=3, title=Паста тестовая 130, minutes=60, calories=280, type=LUNCH)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=147, cuisineId=3, title=Паста тестовая 140, minutes=70, calories=290, type=DESSERT)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=157, cuisineId=3, title=Паста тестовая 150, minutes=80, calories=300, type=LUNCH)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=167, cuisineId=3, title=Паста тестовая 160, minutes=10, calories=310, type=DESSERT)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=177, cuisineId=3, title=Паста тестовая 170, minutes=20, calories=320, type=LUNCH)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=187, cuisineId=3, title=Паста тестовая 180, minutes=30, calories=330, type=DESSERT)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=197, cuisineId=3, title=Паста тестовая 190, minutes=40, calories=340, type=LUNCH)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=27, cuisineId=3, title=Паста тестовая 20, minutes=30, calories=170, type=DESSERT)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=207, cuisineId=3, title=Паста тестовая 200, minutes=50, calories=350, type=DESSERT)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=217, cuisineId=3, title=Паста тестовая 210, minutes=60, calories=360, type=LUNCH)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=227, cuisineId=3, title=Паста тестовая 220, minutes=70, calories=370, type=DESSERT)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=237, cuisineId=3, title=Паста тестовая 230, minutes=80, calories=380, type=LUNCH)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=247, cuisineId=3, title=Паста тестовая 240, minutes=10, calories=390, type=DESSERT)
+2026-12-11 14:13:13.541  2167-2232  ROOM_LAB                com.example.pr_8                     D  Recipe(id=257, cuisineId=3, title=Паста тестовая 250, minutes=20, calories=400, type=LUNCH)
+2026-12-11 14:13:13.542  2167-2232  ROOM_LAB                com.example.pr_8                     D  Показаны первые 20 результатов из 101
+2026-12-11 14:13:13.542  2167-2232  ROOM_LAB                com.example.pr_8                     D  > stat
+2026-12-11 14:13:13.543  2167-2231  ROOM_LAB                com.example.pr_8                     D  Всего рецептов: 1006
+2026-12-11 14:13:13.543  2167-2231  ROOM_LAB                com.example.pr_8                     D  Средняя калорийность: 410.54 ккал
+2026-12-11 14:13:13.543  2167-2231  ROOM_LAB                com.example.pr_8                     D  === Проверка завершена ===

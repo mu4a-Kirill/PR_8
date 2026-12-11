@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Room: рецепты</string>
+    <string name="screen_title">База данных Room</string>
+    <string name="screen_description">Вариант 11: кухни и рецепты. Результат каждой команды выводится в Logcat с тегом ROOM_LAB.</string>
+    <string name="status_preparing">Подготовка базы данных…</string>
+    <string name="status_ready">Пустая база готова. Можно открыть Database Inspector, затем запустить проверку.</string>
+    <string name="status_running">Выполняется сценарий из 27 команд…</string>
+    <string name="status_done">Проверка завершена. Открой Logcat с фильтром tag:ROOM_LAB.</string>
+    <string name="status_error">Ошибка: %1$s</string>
+    <string name="run_script">Запустить проверку</string>
+</resources>
